@@ -1,6 +1,6 @@
 import React from 'react';
 import {
-  ArrowRight, BookOpen, CalendarDays, Clock3, HardHat, Layers3, Music2, Plus
+  ArrowRight, BookOpen, CalendarDays, Clock3, NotebookPen, Image, Layers3, Music2, Plus
 } from 'lucide-react';
 import { BookCover } from '../Library/BookCover';
 import './home.css';
@@ -84,14 +84,24 @@ export const Home = ({ library, stats, onSelectBook, onOpenLibrary, onOpenGuide,
 
           <section className="home-panel roadmap-panel" aria-labelledby="roadmap-heading">
             <div className="roadmap-header">
-              <HardHat size={26} strokeWidth={1.8} aria-hidden="true" />
-              <div><h2 id="roadmap-heading">施工区</h2><p>查看阅读功能的开发进度。</p></div>
+              <NotebookPen size={26} strokeWidth={1.8} aria-hidden="true" />
+              <div><h2 id="roadmap-heading">版本进度</h2><p>Reeder AI v1.3.0</p></div>
             </div>
             <div className="roadmap-list">
               <div className="roadmap-item">
+                <NotebookPen size={23} strokeWidth={1.8} aria-hidden="true" />
+                <div><strong>高亮与笔记</strong><p>选中正文标色或写短评，在笔记中搜索原句。</p></div>
+                <span>已上线</span>
+              </div>
+              <div className="roadmap-item">
+                <Image size={23} strokeWidth={1.8} aria-hidden="true" />
+                <div><strong>自定义壁纸</strong><p>点击顶部图片按钮，导入背景图并调整透明度。</p></div>
+                <span>已上线</span>
+              </div>
+              <div className="roadmap-item">
                 <Music2 size={23} strokeWidth={1.8} aria-hidden="true" />
                 <div><strong>音乐播放器</strong><p>打开书籍后，点击顶部音符，从网易云歌单选歌。</p></div>
-                <span>首版可用</span>
+                <span>已上线</span>
               </div>
             </div>
           </section>
